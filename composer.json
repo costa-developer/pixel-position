@@ -1,0 +1,15 @@
+{
+    "name": "developer1/pixel-position",
+    "autoload": {
+        "psr-4": {
+            "Developer1\\PixelPosition\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Tendai",
+            "email": "tendai@web2web.co.za"
+        }
+    ],
+    "require": {}
+}
